@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel",
+  "description": "A tactical personal security, live-tracking, and threat-intelligence platform designed for Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
